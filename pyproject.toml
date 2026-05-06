@@ -1,0 +1,6 @@
+[project]
+name = "strawpoll-api"
+version = "0.1.0"
+description = "A small poll creation and voting API for the Boot.dev capstone project."
+requires-python = ">=3.11"
+readme = "README.md"
